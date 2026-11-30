@@ -1,0 +1,3 @@
+* text=auto eol=lf
+dist/assets/marca/*.svg -text
+dist/assets/fontes/*-OFL.txt -whitespace
