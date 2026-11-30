@@ -3,415 +3,751 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="O guia da identidade visual do casamento de Jeremias e Yasmin. Conheça a assinatura, a paleta, a tipografia e suas aplicações.">
+  <meta name="description" content="O guia de identidade visual do casamento de Jeremias e Yasmin. Fundamentos, logotipo, paleta, tipografia e aplicações.">
   <meta name="theme-color" content="#232c31">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Jeremias &amp; Yasmin | Identidade Visual do Nosso Casamento">
   <meta property="og:description" content="Um guia dos elementos visuais que dão unidade ao nosso casamento.">
   <meta property="og:locale" content="pt_BR">
   <link rel="icon" href="assets/marca/monograma-principal.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fontes/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="visual-identity.css">
+  <link rel="stylesheet" href="applications.css">
   <script src="script.js" defer></script>
   <title>Jeremias &amp; Yasmin | Identidade Visual do Nosso Casamento</title>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-  <details class="menu">
-    <summary aria-controls="menu-painel"><span class="menu-current" aria-hidden="true">Introdução</span><span class="menu-word">Índice</span><span class="menu-icon" aria-hidden="true"></span></summary>
-    <nav id="menu-painel" aria-label="Navegação por capítulos">
-      <a class="menu-index" href="#indice">Ver índice completo</a>
-      <ol><li><a href="#essencia" data-chapter-link="essencia"><span>01</span>Essência</a></li>
-<li><a href="#identidade-visual" data-chapter-link="identidade-visual"><span>02</span>Identidade Visual</a></li>
-<li><a href="#aplicacoes" data-chapter-link="aplicacoes"><span>03</span>Aplicações</a></li>
-<li><a href="#experiencia" data-chapter-link="experiencia"><span>04</span>Experiência da Marca</a></li></ol>
-    </nav>
-  </details>
+  <div class="guide-toolbar">
+    <a class="guide-home" href="#inicio" aria-label="Jeremias e Yasmin, início">
+      <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+      <span>Jeremias &amp; Yasmin</span>
+    </a>
+    <details class="menu">
+      <summary aria-controls="menu-painel">
+        <span class="menu-current" aria-hidden="true">Introdução</span>
+        <span class="menu-word">Índice</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </summary>
+      <nav id="menu-painel" aria-label="Navegação por capítulos">
+        <a class="menu-index" href="#indice">Ver índice completo</a>
+        <ol class="menu-list">
+          <li>
+              <a class="menu-chapter" href="#fundamentos" data-chapter-link="fundamentos" data-title="Fundamentos da Marca"><span>01</span> <strong>Fundamentos da Marca</strong></a>
+              <ul><li><a href="#nossa-historia" data-section-link="nossa-historia"><span>01.1</span> Nossa História</a></li>
+<li><a href="#nossa-essencia" data-section-link="nossa-essencia"><span>01.2</span> Personalidade do Casamento</a></li>
+<li><a href="#conceito-criativo" data-section-link="conceito-criativo"><span>01.3</span> Conceito e Linguagem Visual</a></li></ul>
+            </li>
+<li>
+              <a class="menu-chapter" href="#identidade-visual" data-chapter-link="identidade-visual" data-title="Identidade Visual"><span>02</span> <strong>Identidade Visual</strong></a>
+              <ul><li><a href="#logotipo" data-section-link="logotipo"><span>02.1</span> Logotipo &amp; Símbolo</a></li>
+<li><a href="#cores" data-section-link="cores"><span>02.2</span> Paleta de Cores</a></li>
+<li><a href="#tipografia" data-section-link="tipografia"><span>02.3</span> Tipografia</a></li>
+<li><a href="#elementos" data-section-link="elementos"><span>02.4</span> Elementos Gráficos</a></li></ul>
+            </li>
+<li>
+              <a class="menu-chapter" href="#sistema-visual" data-chapter-link="sistema-visual" data-title="Sistema Visual"><span>03</span> <strong>Sistema Visual</strong></a>
+              <ul><li><a href="#assinatura" data-section-link="assinatura"><span>03.1</span> Assinatura Visual</a></li>
+<li><a href="#composicao" data-section-link="composicao"><span>03.2</span> Composição &amp; Estilo</a></li></ul>
+            </li>
+<li>
+              <a class="menu-chapter" href="#aplicacoes" data-chapter-link="aplicacoes" data-title="Aplicações da Identidade"><span>04</span> <strong>Aplicações da Identidade</strong></a>
+              <ul><li><a href="#papelaria" data-section-link="papelaria"><span>04.1</span> Papelaria do Casamento</a></li>
+<li><a href="#digital" data-section-link="digital"><span>04.2</span> Identidade Digital</a></li>
+<li><a href="#convidados" data-section-link="convidados"><span>04.3</span> Experiência dos Convidados</a></li>
+<li><a href="#grande-dia" data-section-link="grande-dia"><span>04.4</span> O Grande Dia</a></li></ul>
+            </li>
+        </ol>
+      </nav>
+    </details>
+  </div>
   <div class="progress" aria-hidden="true"><span></span></div>
 
-  <header class="cover" id="inicio" data-location="inicio">
+  <header class="cover" id="inicio" data-location="inicio" aria-labelledby="capa-titulo">
     <div class="cover__inner">
-      <div class="cover-masthead">
-        <a href="#inicio" aria-label="Jeremias e Yasmin, início"><img src="assets/marca/logo-02.svg" alt="Jeremias &amp; Yasmin, 20.03.2027" decoding="async"></a>
-        <span>Guia da identidade<br>Edição 2026</span>
+      <div class="cover-art" aria-hidden="true">
+        <div class="cover-plate">
+          <img class="cover-mark" src="assets/marca/monograma-02.svg" alt="" width="512" height="558" fetchpriority="high" decoding="async">
+        </div>
       </div>
-      <div class="cover-copy">
-        <h1><span>Identidade Visual</span> <span>do Nosso</span> <span>Casamento</span></h1>
+      <div class="cover-intro">
+        <span class="cover-intro__label">Manual de identidade</span>
         <p>As formas, cores e texturas que dão ao nosso casamento uma assinatura própria, do primeiro convite ao último detalhe.</p>
-        <a class="button button--light" href="#indice">Explorar o guia</a>
       </div>
-      <figure class="cover-photo">
-        <img src="assets/convite.webp" srcset="assets/convite-740.webp 740w, assets/convite.webp 1254w" sizes="(max-width: 720px) 90vw, 49vw" alt="Convite de Jeremias e Yasmin sobre papel texturizado, com folhagens delicadas em azul e verde" width="1254" height="1254" fetchpriority="high" decoding="async">
-        <figcaption><span>Convite e envelope</span><time datetime="2027-03-20">20 de março de 2027</time></figcaption>
-      </figure>
+      <div class="cover-heading">
+        <span class="cover-edition">Versão 2.0 <span></span> Edição 2026</span>
+        <h1 id="capa-titulo"><span>Identidade Visual</span> <span>do Nosso Casamento</span></h1>
+      </div>
+      <div class="cover-colophon">
+        <a href="#indice">Explorar o guia</a>
+        <time datetime="2027-03-20">20 de março de 2027</time>
+      </div>
     </div>
   </header>
 
   <main id="conteudo" tabindex="-1">
     <section class="index" id="indice" data-location="indice" aria-labelledby="indice-titulo">
       <div class="index__inner">
-        <header data-reveal="type"><h2 id="indice-titulo">Índice</h2><p>Quatro capítulos para conhecer a identidade do casamento e orientar suas aplicações.</p></header>
-        <ol class="index-list"><li class="index-row" data-reveal>
-  <a class="index-heading" href="#essencia"><span>01</span><strong>Essência</strong></a>
-  <ul><li><a href="#nossa-historia"><span>01.1</span> Nossa História</a></li>
-<li><a href="#nossa-essencia"><span>01.2</span> Nossa Essência</a></li>
-<li><a href="#conceito-criativo"><span>01.3</span> Conceito Criativo</a></li></ul>
-</li>
-<li class="index-row" data-reveal>
-  <a class="index-heading" href="#identidade-visual"><span>02</span><strong>Identidade Visual</strong></a>
-  <ul><li><a href="#logotipo"><span>02.1</span> Logotipo &amp; Símbolo</a></li>
-<li><a href="#cores"><span>02.2</span> Paleta de Cores</a></li>
-<li><a href="#tipografia"><span>02.3</span> Tipografia</a></li>
-<li><a href="#elementos"><span>02.4</span> Elementos Gráficos</a></li></ul>
-</li>
-<li class="index-row" data-reveal>
-  <a class="index-heading" href="#aplicacoes"><span>03</span><strong>Aplicações</strong></a>
-  <ul><li><a href="#papelaria"><span>03.1</span> Papelaria do Casamento</a></li>
-<li><a href="#convidados"><span>03.2</span> Experiência dos Convidados</a></li>
-<li><a href="#digital"><span>03.3</span> Identidade Digital</a></li>
-<li><a href="#ambientacao"><span>03.4</span> Ambientação &amp; Detalhes</a></li></ul>
-</li>
-<li class="index-row" data-reveal>
-  <a class="index-heading" href="#experiencia"><span>04</span><strong>Experiência da Marca</strong></a>
-  <ul><li><a href="#assinatura"><span>04.1</span> Assinatura Visual</a></li>
-<li><a href="#composicao"><span>04.2</span> Composição &amp; Estilo</a></li>
-<li><a href="#grande-dia"><span>04.3</span> O Grande Dia</a></li></ul>
-</li></ol>
+        <header data-reveal="type">
+          <h2 id="indice-titulo">Índice do guia</h2>
+          <p>Da história que inspira a identidade às peças da celebração.</p>
+        </header>
+        <ol class="index-list"><li data-reveal="panel" style="--delay:0ms">
+              <a class="index-heading" href="#fundamentos" data-chapter-link="fundamentos" data-title="Fundamentos da Marca"><span>01</span> <strong>Fundamentos da Marca</strong></a>
+              <ul><li><a href="#nossa-historia" data-section-link="nossa-historia"><span>01.1</span> Nossa História</a></li>
+<li><a href="#nossa-essencia" data-section-link="nossa-essencia"><span>01.2</span> Personalidade do Casamento</a></li>
+<li><a href="#conceito-criativo" data-section-link="conceito-criativo"><span>01.3</span> Conceito e Linguagem Visual</a></li></ul>
+            </li>
+<li data-reveal="panel" style="--delay:55ms">
+              <a class="index-heading" href="#identidade-visual" data-chapter-link="identidade-visual" data-title="Identidade Visual"><span>02</span> <strong>Identidade Visual</strong></a>
+              <ul><li><a href="#logotipo" data-section-link="logotipo"><span>02.1</span> Logotipo &amp; Símbolo</a></li>
+<li><a href="#cores" data-section-link="cores"><span>02.2</span> Paleta de Cores</a></li>
+<li><a href="#tipografia" data-section-link="tipografia"><span>02.3</span> Tipografia</a></li>
+<li><a href="#elementos" data-section-link="elementos"><span>02.4</span> Elementos Gráficos</a></li></ul>
+            </li>
+<li data-reveal="panel" style="--delay:110ms">
+              <a class="index-heading" href="#sistema-visual" data-chapter-link="sistema-visual" data-title="Sistema Visual"><span>03</span> <strong>Sistema Visual</strong></a>
+              <ul><li><a href="#assinatura" data-section-link="assinatura"><span>03.1</span> Assinatura Visual</a></li>
+<li><a href="#composicao" data-section-link="composicao"><span>03.2</span> Composição &amp; Estilo</a></li></ul>
+            </li>
+<li data-reveal="panel" style="--delay:165ms">
+              <a class="index-heading" href="#aplicacoes" data-chapter-link="aplicacoes" data-title="Aplicações da Identidade"><span>04</span> <strong>Aplicações da Identidade</strong></a>
+              <ul><li><a href="#papelaria" data-section-link="papelaria"><span>04.1</span> Papelaria do Casamento</a></li>
+<li><a href="#digital" data-section-link="digital"><span>04.2</span> Identidade Digital</a></li>
+<li><a href="#convidados" data-section-link="convidados"><span>04.3</span> Experiência dos Convidados</a></li>
+<li><a href="#grande-dia" data-section-link="grande-dia"><span>04.4</span> O Grande Dia</a></li></ul>
+            </li></ol>
       </div>
     </section>
 
     <div class="manifesto">
       <div class="manifesto__inner">
-        <img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async">
-        <p data-reveal="type">Duas iniciais se entrelaçam. Em torno delas, azuis suaves, verde sálvia e a textura do papel dão forma ao que queremos transmitir.</p>
+        <div class="manifesto-signature">
+          <img src="assets/marca/logo-principal.svg" alt="Assinatura principal de Jeremias e Yasmin, 20 de março de 2027" loading="lazy" decoding="async">
+        </div>
+        <p data-reveal="type"><span>Duas iniciais se entrelaçam.</span> <span>Em torno delas, azuis suaves, verde sálvia e a textura do papel dão forma ao que queremos transmitir.</span></p>
       </div>
     </div>
 
-    <section class="chapter" aria-labelledby="essencia-titulo">
-    <header class="chapter-cover chapter-cover--essencia" id="essencia" data-location="essencia" data-chapter="essencia">
-  <div class="chapter-cover__inner">
-    <div class="chapter-kicker"><span>Capítulo 01</span><span class="chapter-rule" aria-hidden="true"></span></div>
-    <div class="chapter-art" aria-hidden="true"><img src="assets/marca/monograma-preto.svg" alt="" loading="lazy" decoding="async"></div>
-    <div class="chapter-cover__bottom">
-      <h2 id="essencia-titulo" data-reveal="type">Essência</h2>
-      <p data-reveal style="--delay:110ms">O sentido que orienta cada escolha do casamento, do desenho das iniciais ao toque do papel.</p>
-    </div>
-  </div>
-</header>
-    <div class="chapter-pages">
-      <section class="spread" id="nossa-historia" data-location="nossa-historia" data-chapter="essencia" aria-labelledby="nossa-historia-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#essencia">Essência</a><span>01.1</span></div>
-    <h3 id="nossa-historia-titulo">Nossa História</h3>
-    <p>O começo, as memórias do caminho e o que significa celebrar este dia juntos.</p>
-
-  </header>
-  <div class="spread-content"><div class="story-sheet">
-        <article class="story-entry" data-reveal style="--delay:0ms"><h4>Como tudo começou</h4><p data-story-text="inicio">[Contem aqui como vocês se conheceram e o que ficou daquele primeiro encontro.]</p></article>
-<article class="story-entry" data-reveal style="--delay:65ms"><h4>O caminho até aqui</h4><p data-story-text="caminho">[Registrem uma lembrança que ajude a contar o que vocês construíram juntos.]</p></article>
-<article class="story-entry" data-reveal style="--delay:130ms"><h4>O sentido deste dia</h4><p data-story-text="significado">[Escrevam o que significa celebrar este momento com as pessoas queridas.]</p></article>
-        <div class="story-actions"><button class="button js-only" type="button" data-edit-story>Editar rascunho</button><p class="inline-status" id="story-status" role="status"></p></div>
-      </div></div>
-</section>
-      <section class="spread" id="nossa-essencia" data-location="nossa-essencia" data-chapter="essencia" aria-labelledby="nossa-essencia-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#essencia">Essência</a><span>01.2</span></div>
-    <h3 id="nossa-essencia-titulo">Nossa Essência</h3>
-    <p>Três ideias que se traduzem no desenho, no espaço e na maneira de receber.</p>
-
-  </header>
-  <div class="spread-content"><div class="values-grid">
-        <article class="value value--union" data-reveal><h4>União</h4><p>No monograma, as duas letras dividem o mesmo gesto e conservam seus próprios contornos.</p></article>
-        <article class="value value--light" data-reveal style="--delay:80ms"><h4>Leveza</h4><p>Os tons suaves, as margens generosas e a delicadeza dos traços dão espaço à composição.</p></article>
-        <article class="value value--care" data-reveal style="--delay:160ms"><h4>Acolhimento</h4><p>A textura do papel e as referências naturais aproximam a identidade de quem recebe o convite.</p></article>
-      </div></div>
-</section>
-      <section class="spread" id="conceito-criativo" data-location="conceito-criativo" data-chapter="essencia" aria-labelledby="conceito-criativo-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#essencia">Essência</a><span>01.3</span></div>
-    <h3 id="conceito-criativo-titulo">Conceito Criativo</h3>
-    <p>O desenho parte das iniciais. As cores e os materiais dão continuidade a esse primeiro gesto.</p>
-
-  </header>
-  <div class="spread-content"><div class="concept-panel" data-reveal>
-          <div><img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async"></div><img src="assets/folhagens.webp" alt="Detalhe em aquarela das folhagens do convite" width="405" height="245" loading="lazy" decoding="async">
+    <section class="chapter" aria-labelledby="fundamentos-titulo">
+      <header class="chapter-cover chapter-cover--fundamentos" id="fundamentos" data-location="fundamentos" data-chapter="fundamentos">
+        <span class="legacy-anchor" id="essencia"></span>
+        <div class="chapter-cover__inner">
+          <div class="chapter-kicker"><span>Capítulo</span><span>01</span></div>
+          <div class="chapter-art chapter-art--foundation" aria-hidden="true"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="chapter-cover__bottom">
+            <h2 id="fundamentos-titulo" data-reveal="type"><span>Fundamentos</span> <span>da Marca</span></h2>
+            <p data-reveal="caption">O sentido que orienta cada escolha do casamento, do desenho das iniciais ao toque do papel.</p>
+          </div>
         </div>
-        <div class="commentary-pair">
-          <div><h4>O traço</h4><p>O encontro entre as hastes e as curvas do Y e do J cria um desenho que pode assinar sozinho.</p></div>
-          <div><h4>A matéria</h4><p>A aquarela fica nas bordas do convite. O centro livre dá espaço ao desenho e à informação.</p></div>
-        </div></div>
-</section>
-    </div>
+      </header>
+      <div class="chapter-pages foundation-pages">
+        <section class="spread" id="nossa-historia" data-location="nossa-historia" data-chapter="fundamentos" aria-labelledby="nossa-historia-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#fundamentos">Fundamentos da Marca</a><span>01.1</span></div>
+            <h3 id="nossa-historia-titulo">Nossa História</h3>
+            <p>O começo, as memórias do caminho e o que significa celebrar este dia juntos.</p>
+            <button class="button button--light js-only" type="button" data-edit-story>Editar rascunho</button>
+            <p class="inline-status" id="story-status" role="status"></p>
+          </header>
+          <div class="spread-content">
+            <div class="story-sheet">
+              <article class="story-entry story-entry--lead" data-reveal="panel">
+                <h4>Como tudo começou</h4>
+                <p data-story-text="inicio">[Contem aqui como vocês se conheceram e o que ficou daquele primeiro encontro.]</p>
+                <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+              </article>
+              <article class="story-entry" data-reveal="panel">
+                <h4>O caminho até aqui</h4>
+                <p data-story-text="caminho">[Registrem uma lembrança que ajude a contar o que vocês construíram juntos.]</p>
+              </article>
+              <article class="story-entry" data-reveal="panel" style="--delay:70ms">
+                <h4>O sentido deste dia</h4>
+                <p data-story-text="significado">[Escrevam o que significa celebrar este momento com as pessoas queridas.]</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" id="nossa-essencia" data-location="nossa-essencia" data-chapter="fundamentos" aria-labelledby="nossa-essencia-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#fundamentos">Fundamentos da Marca</a><span>01.2</span></div>
+            <h3 id="nossa-essencia-titulo">Personalidade do Casamento</h3>
+            <p>Três ideias que se traduzem no desenho, no espaço e na maneira de receber.</p>
+          </header>
+          <div class="spread-content">
+            <div class="values-grid">
+              <article class="value value--union" data-reveal="panel">
+                <img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async">
+                <h4>União</h4>
+                <p>No monograma, as duas letras dividem o mesmo gesto e conservam seus próprios contornos.</p>
+              </article>
+              <article class="value value--light" data-reveal="panel" style="--delay:70ms">
+                <h4>Leveza</h4>
+                <p>Os tons suaves, as margens generosas e a delicadeza dos traços dão espaço à composição.</p>
+              </article>
+              <article class="value value--care" data-reveal="panel" style="--delay:125ms">
+                <h4>Acolhimento</h4>
+                <p>A textura do papel e as referências naturais aproximam a identidade de quem recebe o convite.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" id="conceito-criativo" data-location="conceito-criativo" data-chapter="fundamentos" aria-labelledby="conceito-criativo-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#fundamentos">Fundamentos da Marca</a><span>01.3</span></div>
+            <h3 id="conceito-criativo-titulo">Conceito e Linguagem Visual</h3>
+            <p>O desenho parte das iniciais. As cores e os materiais dão continuidade a esse primeiro gesto.</p>
+          </header>
+          <div class="spread-content">
+            <figure class="concept-board" data-reveal="image">
+              <img src="assets/assinatura-principal-folhagens.webp" alt="Prancha original com assinatura azul acinzentada sobre branco suave e folhagens em aquarela" width="1728" height="972" loading="lazy" decoding="async">
+              <figcaption>Assinatura na prancha original da identidade</figcaption>
+            </figure>
+            <div class="commentary-pair">
+              <div><h4>O traço</h4><p>O encontro entre as hastes e as curvas do Y e do J cria um desenho que pode assinar sozinho.</p></div>
+              <div><h4>A matéria</h4><p>A aquarela fica nas bordas do convite. O centro livre dá espaço ao desenho e à informação.</p></div>
+            </div>
+          </div>
+        </section>
+      </div>
     </section>
 
     <section class="chapter" aria-labelledby="identidade-visual-titulo">
-    <header class="chapter-cover chapter-cover--identidade-visual" id="identidade-visual" data-location="identidade-visual" data-chapter="identidade-visual">
-  <div class="chapter-cover__inner">
-    <div class="chapter-kicker"><span>Capítulo 02</span><span class="chapter-rule" aria-hidden="true"></span></div>
-    <div class="chapter-art" aria-hidden="true"><img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async"></div>
-    <div class="chapter-cover__bottom">
-      <h2 id="identidade-visual-titulo" data-reveal="type"><span>Identidade</span> <span>Visual</span></h2>
-      <p data-reveal style="--delay:110ms">As formas, cores e letras que fazem o casamento ser reconhecível em qualquer formato.</p>
-    </div>
-  </div>
-</header>
-    <div class="chapter-pages">
-      <section class="spread" id="logotipo" data-location="logotipo" data-chapter="identidade-visual" aria-labelledby="logotipo-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#identidade-visual">Identidade Visual</a><span>02.1</span></div>
-    <h3 id="logotipo-titulo">Logotipo &amp; Símbolo</h3>
-    <p>A assinatura completa reúne o monograma, os nomes e a data. O monograma também pode ser aplicado sozinho em suportes menores.</p>
-    <a class="button" href="assets/identidade-visual-jy.zip" download>Baixar todos os SVGs</a>
-  </header>
-  <div class="spread-content"><div class="marks-overview">
-        <figure class="mark-tile mark-tile--primary" data-reveal><figcaption>Assinatura completa</figcaption><img src="assets/marca/logo-principal.svg" alt="Assinatura oficial de Jeremias e Yasmin" loading="lazy" decoding="async"></figure>
-        <figure class="mark-tile mark-tile--symbol" data-reveal style="--delay:75ms"><figcaption>Monograma</figcaption><img src="assets/marca/monograma-principal.svg" alt="Monograma oficial YJ" loading="lazy" decoding="async"></figure>
-      </div>
-      <div class="variation-panel" data-reveal>
-        <div class="variation-head"><h4>Versões de cor</h4><p>A amostra aplica a mesma versão às duas composições.</p></div>
-        <fieldset class="variation-controls js-only"><legend class="sr-only">Selecione uma versão de cor</legend><label class="variant-option"><input type="radio" name="variant" value="0" checked><span>Principal</span></label><label class="variant-option"><input type="radio" name="variant" value="1"><span>Versão 02</span></label><label class="variant-option"><input type="radio" name="variant" value="2"><span>Versão 03</span></label><label class="variant-option"><input type="radio" name="variant" value="3"><span>Versão 04</span></label><label class="variant-option"><input type="radio" name="variant" value="4"><span>Branca</span></label><label class="variant-option"><input type="radio" name="variant" value="5"><span>Preta</span></label></fieldset>
-        <div class="variation-preview" id="variation-preview" data-surface="paper">
-          <div><img src="assets/marca/logo-principal.svg" alt="Assinatura na versão principal" loading="lazy" decoding="async"></div>
-          <div><img src="assets/marca/monograma-principal.svg" alt="Monograma na versão principal" loading="lazy" decoding="async"></div>
+      <header class="chapter-cover chapter-cover--identidade-visual" id="identidade-visual" data-location="identidade-visual" data-chapter="identidade-visual">
+
+        <div class="chapter-cover__inner">
+          <div class="chapter-kicker"><span>Capítulo</span><span>02</span></div>
+          <div class="chapter-art chapter-art--identity" aria-hidden="true"><img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="chapter-cover__bottom">
+            <h2 id="identidade-visual-titulo" data-reveal="type"><span>Identidade</span> <span>Visual</span></h2>
+            <p data-reveal="caption">As formas, as cores e as letras que tornam o casamento reconhecível em cada peça.</p>
+          </div>
         </div>
-        <div class="variation-links"><a id="download-logo" href="assets/marca/logo-principal.svg" download>Baixar assinatura</a><a id="download-mark" href="assets/marca/monograma-principal.svg" download>Baixar monograma</a></div>
-        <p class="technical-note">Os arquivos 02 e 04 correspondem à mesma versão em branco mineral. Os arquivos originais incluem as duas numerações.</p>
-      </div>
-      <div class="construction-grid">
-        <figure class="construction" data-reveal>
-          <div class="construction-drawing"><div><img src="assets/marca/logo-principal.svg" alt="Assinatura com linhas-guia e margem de proteção" loading="lazy" decoding="async"></div></div>
-          <figcaption><strong>Proporção e área de proteção</strong><p>A assinatura completa tem proporção aproximada de 1,73:1 e o monograma, de 0,92:1. Reserve ao redor de cada peça pelo menos ¼ da largura do monograma usado.</p></figcaption>
-        </figure>
-        <figure class="minimum" data-reveal style="--delay:75ms">
-          <div class="minimum-samples"><div><img src="assets/marca/logo-preta.svg" alt="Assinatura completa a 200 pixels de largura" loading="lazy" decoding="async"><span>200 px / 36 mm</span></div><div><img src="assets/marca/monograma-preto.svg" alt="Monograma a 32 pixels de largura" loading="lazy" decoding="async"><span>32 px / 12 mm</span></div></div>
-          <figcaption><strong>Tamanhos mínimos sugeridos</strong><p>Os valores indicam a largura da arte em tela e em impressão. Faça uma prova no material definitivo, sobretudo quando a data integrar a assinatura.</p></figcaption>
-        </figure>
-      </div>
-      <div class="guideline-list"><p><strong>Fundos claros</strong> Use a versão principal em áreas livres e a preta quando precisar de mais contraste.</p><p><strong>Fundos escuros</strong> Use branco mineral ou branco. Sobre fotografia, procure uma área uniforme.</p><p><strong>Escala e posição</strong> Redimensione proporcionalmente e preserve a orientação, os traços e o espaçamento do SVG.</p></div></div>
-</section>
-      <section class="spread" id="cores" data-location="cores" data-chapter="identidade-visual" aria-labelledby="cores-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#identidade-visual">Identidade Visual</a><span>02.2</span></div>
-    <h3 id="cores-titulo">Paleta de Cores</h3>
-    <p>O azul cinza assina. O azul névoa abre espaço, o verde sálvia aproxima a paleta das folhagens e o branco mineral dá base ao conjunto.</p>
-    <a class="text-link" href="assets/marca/paleta-oficial.svg" download>Baixar paleta em SVG</a>
-  </header>
-  <div class="spread-content"><div class="swatches"><article class="swatch" style="--tone: var(--blue); --delay: 0ms" data-reveal>
- <h4>Azul cinza</h4><p>Cor da assinatura principal</p>
- <dl><div><dt>RGB</dt><dd>127, 146, 160</dd></div><div><dt>HEX</dt><dd><button class="hex-copy" type="button" data-copy="#7F92A0" aria-label="Copiar #7F92A0, Azul cinza">#7F92A0<span aria-hidden="true">⧉</span></button></dd></div></dl>
-</article>
-<article class="swatch" style="--tone: var(--mist); --delay: 60ms" data-reveal>
- <h4>Azul névoa</h4><p>Fundos e suportes claros</p>
- <dl><div><dt>RGB</dt><dd>194, 213, 228</dd></div><div><dt>HEX</dt><dd><button class="hex-copy" type="button" data-copy="#C2D5E4" aria-label="Copiar #C2D5E4, Azul névoa">#C2D5E4<span aria-hidden="true">⧉</span></button></dd></div></dl>
-</article>
-<article class="swatch" style="--tone: var(--sage); --delay: 120ms" data-reveal>
- <h4>Verde sálvia</h4><p>Variante da assinatura e acentos</p>
- <dl><div><dt>RGB</dt><dd>158, 175, 139</dd></div><div><dt>HEX</dt><dd><button class="hex-copy" type="button" data-copy="#9EAF8B" aria-label="Copiar #9EAF8B, Verde sálvia">#9EAF8B<span aria-hidden="true">⧉</span></button></dd></div></dl>
-</article>
-<article class="swatch" style="--tone: var(--paper); --delay: 180ms" data-reveal>
- <h4>Branco mineral</h4><p>Base neutra e assinatura clara</p>
- <dl><div><dt>RGB</dt><dd>236, 237, 232</dd></div><div><dt>HEX</dt><dd><button class="hex-copy" type="button" data-copy="#ECEDE8" aria-label="Copiar #ECEDE8, Branco mineral">#ECEDE8<span aria-hidden="true">⧉</span></button></dd></div></dl>
-</article></div><p class="inline-status palette-status" id="copy-status" role="status"></p></div>
-</section>
-      <section class="spread" id="tipografia" data-location="tipografia" data-chapter="identidade-visual" aria-labelledby="tipografia-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#identidade-visual">Identidade Visual</a><span>02.3</span></div>
-    <h3 id="tipografia-titulo">Tipografia</h3>
-    <p>Instrument Serif e Instrument Sans são a proposta tipográfica para o guia e as peças. As letras da assinatura pertencem ao desenho original.</p>
+      </header>
+      <div class="chapter-pages visual-identity">
+        <section class="spread" id="logotipo" data-location="logotipo" data-chapter="identidade-visual" aria-labelledby="logotipo-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#identidade-visual">Identidade visual</a><span>02.1</span></div>
+            <h3 id="logotipo-titulo">Logotipo &amp;<br>Símbolo</h3>
+            <p>A assinatura completa reúne o monograma, os nomes e a data. As iniciais também podem aparecer sozinhas, em selos, guardanapos e outros suportes menores.</p>
+            <a class="button" href="assets/identidade-visual-jy.zip" download>Baixar SVGs originais</a>
+          </header>
+          <div class="spread-content identity-stage">
+            <div class="identity-mark-study" data-reveal="image">
+              <figure class="identity-mark-primary">
+                <figcaption>Assinatura principal</figcaption>
+                <img src="assets/marca/logo-principal.svg" alt="Assinatura oficial de Jeremias e Yasmin" width="867" height="502" loading="lazy" decoding="async">
+              </figure>
+              <figure class="identity-mark-secondary">
+                <figcaption>Monograma em negativo</figcaption>
+                <img src="assets/marca/monograma-02.svg" alt="Monograma YJ em branco suave" width="512" height="558" loading="lazy" decoding="async">
+              </figure>
+            </div>
 
-  </header>
-  <div class="spread-content"><article class="type-panel type-panel--display" data-reveal>
-          <div class="type-panel__label">Instrument Serif <span>Títulos e mensagens</span></div>
-          <p class="display-example">Até o último detalhe.</p>
-          <p class="alphabet">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</p><p class="alphabet">0123456789 &amp; À É Ç Ã Õ</p>
-          <div class="type-weights"><span>Regular <b>Aa</b></span><span>Itálico <b class="italic">Aa</b></span></div>
-        </article>
-        <article class="type-panel type-panel--text" data-reveal>
-          <div class="type-panel__label">Instrument Sans <span>Textos, legendas e navegação</span></div>
-          <p class="text-example">Uma celebração feita para ser vivida de perto. Descubra como cada peça prepara, acolhe ou guarda um momento desse dia.</p>
-          <p class="alphabet">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</p><p class="alphabet">0123456789 &amp; À É Ç Ã Õ</p>
-          <div class="type-weights"><span>Regular <b>Aa</b></span><span>Médio <b class="medium">Aa</b></span><span>Seminegrito <b class="semibold">Aa</b></span></div>
-        </article></div>
-</section>
-      <section class="spread" id="elementos" data-location="elementos" data-chapter="identidade-visual" aria-labelledby="elementos-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#identidade-visual">Identidade Visual</a><span>02.4</span></div>
-    <h3 id="elementos-titulo">Elementos Gráficos</h3>
-    <p>Folhagens, texturas e o monograma já aparecem nos materiais de referência. Juntos, eles dão continuidade à identidade para além da assinatura.</p>
+            <div class="identity-variations">
+              <div class="identity-subhead">
+                <h4>Versões de cor</h4>
+                <p>Escolha uma versão para comparar a assinatura e o monograma sobre o mesmo fundo.</p>
+              </div>
+              <fieldset class="variation-controls js-only">
+                <legend class="sr-only">Selecione uma versão de cor</legend>
+                <div class="identity-options">
+                  <label class="variant-option"><input type="radio" name="variant" value="0" checked><span>Principal</span></label>
+                  <label class="variant-option"><input type="radio" name="variant" value="1"><span>Versão 02</span></label>
+                  <label class="variant-option"><input type="radio" name="variant" value="2"><span>Versão 03</span></label>
+                  <label class="variant-option"><input type="radio" name="variant" value="3"><span>Versão 04</span></label>
+                  <label class="variant-option"><input type="radio" name="variant" value="4"><span>Branca</span></label>
+                  <label class="variant-option"><input type="radio" name="variant" value="5"><span>Preta</span></label>
+                </div>
+              </fieldset>
+              <div class="identity-variation-preview" id="variation-preview" data-surface="paper">
+                <div>
+                  <img src="assets/marca/logo-principal.svg" alt="Assinatura na versão principal" width="867" height="502" loading="lazy" decoding="async">
+                </div>
+                <div>
+                  <img src="assets/marca/monograma-principal.svg" alt="Monograma na versão principal" width="512" height="558" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="identity-downloads">
+                <a id="download-logo" href="assets/marca/logo-principal.svg" download>Baixar assinatura</a>
+                <a id="download-mark" href="assets/marca/monograma-principal.svg" download>Baixar monograma</a>
+              </div>
+              <p class="identity-note">As versões 02 e 04 usam a mesma arte em branco suave. No guia original, a 02 aparece sobre azul acinzentado e a 04 sobre verde sálvia.</p>
+            </div>
 
-  </header>
-  <div class="spread-content"><div class="graphic-grid">
-        <figure class="graphic graphic--botanical" data-reveal><img src="assets/folhagens.webp" alt="Folhagens azuis e verdes em aquarela, em detalhe do convite" width="405" height="245" loading="lazy"><figcaption>Folhagens nas bordas</figcaption></figure>
-        <figure class="graphic graphic--paper" data-reveal style="--delay:75ms"><img src="assets/papel.webp" alt="Textura de papel do guardanapo" width="259" height="259" loading="lazy"><figcaption>Textura de papel</figcaption></figure>
-        <figure class="graphic graphic--repeat" data-reveal>
-          <div aria-hidden="true"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"><img src="assets/marca/monograma-03.svg" alt="" loading="lazy" decoding="async"></div><figcaption>Estudo de repetição do monograma</figcaption>
-        </figure>
-      </div></div>
-</section>
-    </div>
+            <div class="identity-measures">
+              <figure>
+                <figcaption>Construção e área de proteção</figcaption>
+                <div class="identity-ruler">
+                  <div class="identity-protection">
+                    <span aria-hidden="true">¼ x</span>
+                    <img src="assets/marca/monograma-principal.svg" alt="Monograma com guia de proteção de um quarto da largura em cada lado" width="512" height="558" loading="lazy" decoding="async">
+                    <span aria-hidden="true">x</span>
+                  </div>
+                </div>
+                <p>A assinatura tem proporção aproximada de <strong>1,73:1</strong> e o monograma, de <strong>0,92:1</strong>. A margem sugerida corresponde a ¼ da largura do monograma em todos os lados.</p>
+              </figure>
+              <figure>
+                <figcaption>Tamanhos mínimos sugeridos</figcaption>
+                <div class="identity-sizes">
+                  <div><img src="assets/marca/logo-preta.svg" alt="" width="867" height="502" loading="lazy" decoding="async"><span>Assinatura: 200 px / 36 mm</span></div>
+                  <div><img src="assets/marca/monograma-preto.svg" alt="" width="512" height="558" loading="lazy" decoding="async"><span>Monograma: 32 px / 12 mm</span></div>
+                </div>
+                <p>As medidas indicam a largura para tela e impressão. Faça uma prova no material definitivo, sobretudo quando a data estiver presente.</p>
+              </figure>
+            </div>
+            <dl class="identity-usage">
+              <div><dt>Fundos claros</dt><dd>Aplique a versão principal em áreas livres. A versão preta oferece mais contraste.</dd></div>
+              <div><dt>Fundos escuros</dt><dd>Use branco suave ou branco. Sobre fotografia, escolha uma área uniforme.</dd></div>
+              <div><dt>Escala e posição</dt><dd>Redimensione proporcionalmente e preserve a orientação, os traços e o espaçamento do SVG.</dd></div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="spread" id="cores" data-location="cores" data-chapter="identidade-visual" aria-labelledby="cores-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#identidade-visual">Identidade visual</a><span>02.2</span></div>
+            <h3 id="cores-titulo">Paleta de<br>Cores</h3>
+            <p>O branco suave dá base à composição. O azul claro e o verde sálvia ocupam os materiais e as folhagens. O azul acinzentado concentra a assinatura e os destaques.</p>
+            <a class="text-link" href="assets/marca/paleta-oficial.svg" download>Baixar paleta em SVG</a>
+          </header>
+          <div class="spread-content identity-stage">
+            <div class="identity-color-study" data-reveal="image">
+              <div class="identity-proportion">
+                <p>Proporção sugerida para o conjunto</p>
+                <div class="identity-proportion-bar" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="identity-color-fields">
+                <article class="identity-color-field identity-color-paper">
+                  <h4>Branco suave</h4>
+                  <p>Base</p>
+                  <div class="identity-color-share">60%</div>
+                  <dl>
+                    <div><dt>RGB</dt><dd>236, 237, 232</dd></div>
+                    <div><dt>HEX</dt><dd><button type="button" data-copy="#ECEDE8" aria-label="Copiar #ECEDE8, Branco suave">#ECEDE8 <span aria-hidden="true">⧉</span></button></dd></div>
+                  </dl>
+                </article>
+                <article class="identity-color-field identity-color-mist">
+                  <h4>Azul claro</h4>
+                  <p>Tecidos e papelaria</p>
+                  <div class="identity-color-share">20%</div>
+                  <dl>
+                    <div><dt>RGB</dt><dd>194, 213, 228</dd></div>
+                    <div><dt>HEX</dt><dd><button type="button" data-copy="#C2D5E4" aria-label="Copiar #C2D5E4, Azul claro">#C2D5E4 <span aria-hidden="true">⧉</span></button></dd></div>
+                  </dl>
+                </article>
+                <article class="identity-color-field identity-color-sage">
+                  <h4>Verde sálvia</h4>
+                  <p>Folhagens e detalhes</p>
+                  <div class="identity-color-share">15%</div>
+                  <dl>
+                    <div><dt>RGB</dt><dd>158, 175, 139</dd></div>
+                    <div><dt>HEX</dt><dd><button type="button" data-copy="#9EAF8B" aria-label="Copiar #9EAF8B, Verde sálvia">#9EAF8B <span aria-hidden="true">⧉</span></button></dd></div>
+                  </dl>
+                </article>
+                <article class="identity-color-field identity-color-blue">
+                  <h4>Azul acinzentado</h4>
+                  <p>Monograma e destaques</p>
+                  <div class="identity-color-share">5%</div>
+                  <dl>
+                    <div><dt>RGB</dt><dd>127, 146, 160</dd></div>
+                    <div><dt>HEX</dt><dd><button type="button" data-copy="#7F92A0" aria-label="Copiar #7F92A0, Azul acinzentado">#7F92A0 <span aria-hidden="true">⧉</span></button></dd></div>
+                  </dl>
+                </article>
+              </div>
+              <p class="inline-status identity-color-status" id="copy-status" role="status"></p>
+            </div>
+            <div class="identity-combinations">
+              <div class="identity-subhead">
+                <h4>Combinações de cor</h4>
+                <p>O conjunto muda de proporção conforme o suporte. Preserve a leitura da assinatura e da informação.</p>
+              </div>
+              <div class="identity-combination-plates">
+                <figure class="identity-combination-light">
+                  <div><img src="assets/marca/monograma-principal.svg" alt="" width="512" height="558" loading="lazy" decoding="async"></div>
+                  <figcaption>Branco suave, azul claro e filete sálvia</figcaption>
+                </figure>
+                <figure class="identity-combination-dark">
+                  <div><img src="assets/marca/monograma-02.svg" alt="" width="512" height="558" loading="lazy" decoding="async"></div>
+                  <figcaption>Branco suave sobre azul acinzentado</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" id="tipografia" data-location="tipografia" data-chapter="identidade-visual" aria-labelledby="tipografia-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#identidade-visual">Identidade visual</a><span>02.3</span></div>
+            <h3 id="tipografia-titulo">Tipografia</h3>
+            <p>Instrument Serif assina os títulos e as mensagens da celebração. Instrument Sans organiza textos, legendas e navegação. As letras do logotipo pertencem ao desenho original.</p>
+          </header>
+          <div class="spread-content identity-stage">
+            <article class="identity-specimen identity-specimen-serif">
+              <header><h4>Instrument Serif</h4><span>Títulos e mensagens</span></header>
+              <p class="identity-serif-title" data-reveal="type">Até o último<br><em>detalhe.</em></p>
+              <div class="identity-glyphs">
+                <p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+                <p>abcdefghijklmnopqrstuvwxyz</p>
+                <p>0123456789 &amp; À É Ç Ã Õ</p>
+                <p>! ? ( ) “ ” . , : / +</p>
+              </div>
+              <ul class="identity-weights">
+                <li><span>Regular</span><b>Aa</b></li>
+                <li><span>Itálico</span><b><i>Aa</i></b></li>
+              </ul>
+            </article>
+            <article class="identity-specimen identity-specimen-sans">
+              <header><h4>Instrument Sans</h4><span>Textos e informações</span></header>
+              <p class="identity-sans-title" data-reveal="type">A celebração<br>de perto.</p>
+              <p class="identity-specimen-body">Uma celebração feita para ser vivida de perto. Descubra como cada peça prepara, acolhe ou guarda um momento desse dia.</p>
+              <div class="identity-glyphs">
+                <p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+                <p>abcdefghijklmnopqrstuvwxyz</p>
+                <p>0123456789 &amp; À É Ç Ã Õ</p>
+                <p>! ? ( ) “ ” . , : / +</p>
+              </div>
+              <ul class="identity-weights">
+                <li><span>Regular · 400</span><b>Aa</b></li>
+                <li><span>Médio · 500</span><b>Aa</b></li>
+                <li><span>Seminegrito · 600</span><b>Aa</b></li>
+                <li><span>Negrito · 700</span><b>Aa</b></li>
+              </ul>
+            </article>
+            <div class="identity-hierarchy">
+              <h4>Hierarquia em uso</h4>
+              <dl>
+                <div><dt>Abertura</dt><dd class="identity-hierarchy-title">O grande dia</dd><dd>Instrument Serif · Regular</dd></div>
+                <div><dt>Seção</dt><dd class="identity-hierarchy-section">Papelaria do casamento</dd><dd>Instrument Serif · Regular</dd></div>
+                <div><dt>Corpo</dt><dd class="identity-hierarchy-body">Cada mensagem recebe o espaço necessário para ser lida de perto.</dd><dd>Instrument Sans · Regular</dd></div>
+                <div><dt>Legenda</dt><dd class="identity-hierarchy-caption">20.03.2027</dd><dd>Instrument Sans · Seminegrito</dd></div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread" id="elementos" data-location="elementos" data-chapter="identidade-visual" aria-labelledby="elementos-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#identidade-visual">Identidade visual</a><span>02.4</span></div>
+            <h3 id="elementos-titulo">Elementos<br>Gráficos</h3>
+            <p>Folhagens, texturas e o monograma dão continuidade à identidade em papéis, tecidos e fundos digitais.</p>
+          </header>
+          <div class="spread-content identity-stage">
+            <div class="identity-graphics">
+              <figure class="identity-graphics-wide" data-reveal="image">
+                <img src="assets/folhagem-oficial.webp" alt="Composição de folhagens da identidade visual" width="620" height="450" loading="lazy" decoding="async">
+                <figcaption><strong>Folhagens nas bordas</strong><span>Recorte da prancha oficial</span></figcaption>
+              </figure>
+              <figure>
+                <div class="identity-graphic-symbols">
+                  <img src="assets/marca/concha-oficial.svg" alt="Concha" width="42" height="36" loading="lazy" decoding="async">
+                  <img src="assets/marca/arco-oficial.svg" alt="Arco" width="42" height="36" loading="lazy" decoding="async">
+                </div>
+                <figcaption><strong>Concha e arco</strong><span>Símbolos junto à data</span></figcaption>
+              </figure>
+              <figure>
+                <img src="assets/papel.webp" alt="Textura clara do papel de guardanapo" width="259" height="259" loading="lazy" decoding="async">
+                <figcaption><strong>Textura de papel</strong><span>Amostra do guardanapo</span></figcaption>
+              </figure>
+              <figure>
+                <img src="assets/folhagens.webp" alt="Folhagens azuis e verdes em aquarela, detalhe do convite" width="405" height="245" loading="lazy" decoding="async">
+                <figcaption><strong>Aquarela do convite</strong><span>Detalhe de aplicação</span></figcaption>
+              </figure>
+              <figure>
+                <div class="identity-graphic-repeat" aria-hidden="true"></div>
+                <figcaption><strong>Repetição das iniciais</strong><span>Estudo de padrão</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="sistema-visual-titulo">
+      <header class="chapter-cover chapter-cover--sistema-visual" id="sistema-visual" data-location="sistema-visual" data-chapter="sistema-visual">
+
+        <div class="chapter-cover__inner">
+          <div class="chapter-kicker"><span>Capítulo</span><span>03</span></div>
+          <div class="chapter-art chapter-art--system" aria-hidden="true"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><div></div></div>
+          <div class="chapter-cover__bottom">
+            <h2 id="sistema-visual-titulo" data-reveal="type"><span>Sistema</span> <span>Visual</span></h2>
+            <p data-reveal="caption">Cor, tipografia, assinatura e textura em composições que podem ser adaptadas a diferentes formatos.</p>
+          </div>
+        </div>
+      </header>
+      <div class="chapter-pages system-pages">
+        <section class="spread showcase-spread" id="assinatura" data-location="assinatura" data-chapter="sistema-visual" aria-labelledby="assinatura-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#sistema-visual">Sistema visual</a><span>03.1</span></div>
+            <h3 id="assinatura-titulo">Assinatura Visual</h3>
+            <p>A assinatura completa reúne o monograma, os nomes e a data. O papel, a cor e a tipografia dão continuidade à mesma composição.</p>
+          </header>
+          <div class="spread-content showcase-content">
+            <div class="showcase-assembly">
+              <figure class="showcase-signature" data-reveal="image">
+                <span class="showcase-label">Branco suave sobre azul profundo</span>
+                <img src="assets/marca/logo-02.svg" alt="Assinatura oficial de Jeremias e Yasmin em branco suave" width="867" height="502" loading="lazy" decoding="async">
+                <figcaption>Assinatura completa</figcaption>
+              </figure>
+              <div class="showcase-materials">
+                <figure class="showcase-type-in-use" data-reveal="type">
+                  <span class="showcase-label">Instrument Serif + Instrument Sans</span>
+                  <p>Uma celebração<br>da nossa união.</p>
+                  <figcaption>20 de março de 2027</figcaption>
+                </figure>
+                <figure class="showcase-paper" data-reveal="image">
+                  <img src="assets/papel.webp" alt="Superfície de papel com textura fina" width="259" height="259" loading="lazy" decoding="async">
+                  <figcaption>Papel fosco de textura fina</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="showcase-proportions" data-reveal>
+              <div class="showcase-proportions-bar" role="img" aria-label="Proporção sugerida da paleta, com 60% de branco suave, 20% de azul claro, 15% de verde sálvia e 5% de azul acinzentado"><span></span><span></span><span></span><span></span></div>
+              <p>Branco suave na base, azul claro nos suportes, sálvia nos detalhes e azul acinzentado na assinatura.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="spread showcase-spread" id="composicao" data-location="composicao" data-chapter="sistema-visual" aria-labelledby="composicao-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#sistema-visual">Sistema visual</a><span>03.2</span></div>
+            <h3 id="composicao-titulo">Composição &amp; Estilo</h3>
+            <p>Escolha um eixo conforme a peça. Em convites, ele conduz à assinatura. Em menus e placas, organiza a leitura da informação.</p>
+          </header>
+          <div class="spread-content showcase-content">
+            <div class="showcase-layouts">
+              <figure class="showcase-layout" data-reveal="image">
+                <div class="showcase-layout-field showcase-layout-field--letter">
+                  <div class="showcase-letter">
+                    <img src="assets/marca/logo-principal.svg" alt="Assinatura oficial centralizada" width="867" height="502" loading="lazy" decoding="async">
+                    <span>Com carinho</span>
+                  </div>
+                </div>
+                <figcaption class="showcase-caption"><strong>Eixo central</strong><span>Alinhe a assinatura e o texto pelo centro. Use um filete fino para acompanhar a margem.</span></figcaption>
+              </figure>
+              <figure class="showcase-layout" data-reveal="image">
+                <div class="showcase-layout-field showcase-layout-field--menu">
+                  <div class="showcase-menu-proof">
+                    <img src="assets/marca/monograma-principal.svg" alt="Monograma oficial alinhado no canto" width="512" height="558" loading="lazy" decoding="async">
+                    <span>À mesa</span>
+                    <time datetime="2027-03-20">20.03.2027</time>
+                  </div>
+                </div>
+                <figcaption class="showcase-caption"><strong>Eixo assimétrico</strong><span>Mantenha o monograma no canto e dê mais escala à mensagem que precisa ser lida primeiro.</span></figcaption>
+              </figure>
+            </div>
+            <div class="showcase-finishes">
+              <figure class="showcase-pattern" data-reveal="image">
+                <div class="showcase-pattern-field" aria-hidden="true">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                  <img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async">
+                </div>
+                <figcaption class="showcase-caption"><strong>Monograma em repetição</strong><span>Intervalos regulares funcionam em forros de envelope, faixas e etiquetas.</span></figcaption>
+              </figure>
+              <dl class="showcase-rules" data-reveal>
+                <div><dt>Margens</dt><dd>Mantenha o filete junto ao perímetro e preserve a área de proteção da marca.</dd></div>
+                <div><dt>Texturas</dt><dd>Use o papel e as folhagens como fundo ou borda e deixe livre a área de leitura.</dd></div>
+                <div><dt>Hierarquia</dt><dd>Use Instrument Serif nos títulos e Instrument Sans na data, nas legendas e nas instruções.</dd></div>
+              </dl>
+            </div>
+            <div class="showcase-signs" data-reveal="image">
+              <figure><img src="assets/marca/concha-oficial.svg" alt="Concha em traço azul acinzentado" width="42" height="36" loading="lazy" decoding="async"><figcaption>Concha</figcaption></figure>
+              <figure><img src="assets/marca/arco-oficial.svg" alt="Arco em traço azul acinzentado" width="42" height="36" loading="lazy" decoding="async"><figcaption>Arco</figcaption></figure>
+              <p>Os sinais que acompanham a data na assinatura também podem aparecer nas bordas de peças comemorativas.</p>
+            </div>
+          </div>
+        </section>
+      </div>
     </section>
 
     <section class="chapter" aria-labelledby="aplicacoes-titulo">
-    <header class="chapter-cover chapter-cover--aplicacoes" id="aplicacoes" data-location="aplicacoes" data-chapter="aplicacoes">
-  <div class="chapter-cover__inner">
-    <div class="chapter-kicker"><span>Capítulo 03</span><span class="chapter-rule" aria-hidden="true"></span></div>
-    <div class="chapter-art" aria-hidden="true"><img src="assets/marca/monograma-preto.svg" alt="" loading="lazy" decoding="async"></div>
-    <div class="chapter-cover__bottom">
-      <h2 id="aplicacoes-titulo" data-reveal="type">Aplicações</h2>
-      <p data-reveal style="--delay:110ms">Do convite à mesa, estudos de como a identidade pode acompanhar cada momento da celebração.</p>
-    </div>
-  </div>
-</header>
-    <div class="chapter-pages">
-      <section class="spread" id="papelaria" data-location="papelaria" data-chapter="aplicacoes" aria-labelledby="papelaria-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#aplicacoes">Aplicações</a><span>03.1</span></div>
-    <h3 id="papelaria-titulo">Papelaria do Casamento</h3>
-    <p>O convite e o envelope estabelecem o tom. Nos demais impressos, o formato e o conteúdo determinam o tamanho da assinatura.</p>
-
-  </header>
-  <div class="spread-content">
-        <figure class="photo-sheet" data-reveal>
-  <a class="photo-link" href="assets/convite.webp" data-photo aria-label="Ampliar convite e envelope fornecidos como referência">
-    <img src="assets/convite.webp" alt="Convite com a assinatura de Jeremias e Yasmin, cercado de folhagens em aquarela, sobre um envelope claro" width="1254" height="1254" loading="lazy" decoding="async">
-    <span class="expand-icon" aria-hidden="true">＋</span>
-  </a>
-  <figcaption>Convite e envelope fornecidos como referência</figcaption>
-</figure>
-        <div class="print-grid" aria-label="Estudos de papelaria">
-          <article class="print-item" data-reveal style="--delay:0ms"><div class="print-card print-card--mist"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><h4>Reserve a data</h4><p>20 de março de 2027</p></div></article>
-<article class="print-item" data-reveal style="--delay:55ms"><div class="print-card print-card--paper"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><h4>Confirmação de presença</h4><p>Confirme até [dia e mês]</p></div></article>
-<article class="print-item" data-reveal style="--delay:110ms"><div class="print-card print-card--sage"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><h4>Cardápio</h4><p>Entrada · Prato principal · Sobremesa</p></div></article>
-<article class="print-item" data-reveal style="--delay:0ms"><div class="print-card print-card--paper"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><h4>Lugar à mesa</h4><p>[Nome do convidado]</p></div></article>
-<article class="print-item" data-reveal style="--delay:55ms"><div class="print-card print-card--mist"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><h4>Programa da cerimônia</h4><p>Celebração dos noivos</p></div></article>
-<article class="print-item" data-reveal style="--delay:110ms"><div class="print-card print-card--paper"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><h4>Cartão de agradecimento</h4><p>Que bom ter vocês aqui.</p></div></article>
+      <header class="chapter-cover chapter-cover--aplicacoes" id="aplicacoes" data-location="aplicacoes" data-chapter="aplicacoes">
+        <span class="legacy-anchor" id="experiencia"></span>
+        <div class="chapter-cover__inner">
+          <div class="chapter-kicker"><span>Capítulo</span><span>04</span></div>
+          <div class="chapter-art chapter-art--applications" aria-hidden="true"><img src="assets/convite.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async"></div>
+          <div class="chapter-cover__bottom">
+            <h2 id="aplicacoes-titulo" data-reveal="type"><span>Aplicações</span> <span>da Identidade</span></h2>
+            <p data-reveal="caption">Do primeiro convite à lembrança que fica depois da festa.</p>
+          </div>
         </div>
-        <p class="figure-note">Estudos de composição para impressos do casamento.</p></div>
-</section>
-      <section class="spread" id="convidados" data-location="convidados" data-chapter="aplicacoes" aria-labelledby="convidados-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#aplicacoes">Aplicações</a><span>03.2</span></div>
-    <h3 id="convidados-titulo">Experiência dos Convidados</h3>
-    <p>Da chegada ao lugar à mesa, as primeiras mensagens precisam ser fáceis de encontrar e ler. O monograma assina esses pontos de contato.</p>
+      </header>
+      <div class="chapter-pages applications-pages">
+        <section class="spread showcase-spread" id="papelaria" data-location="papelaria" data-chapter="aplicacoes" aria-labelledby="papelaria-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#aplicacoes">Aplicações da identidade</a><span>04.1</span></div>
+            <h3 id="papelaria-titulo">Papelaria do Casamento</h3>
+            <p>O convite e o envelope estabelecem o tom. Nos demais impressos, o formato e o conteúdo determinam o tamanho da assinatura.</p>
+          </header>
+          <div class="spread-content showcase-content">
+            <figure class="photo-sheet" data-reveal="image">
+              <a class="photo-link showcase-photo showcase-photo--invitation" href="assets/convite.webp" data-photo aria-label="Ampliar convite e envelope">
+                <img src="assets/convite.webp" alt="Convite com a assinatura de Jeremias e Yasmin, cercado de folhagens em aquarela sobre um envelope claro" width="1254" height="1254" loading="lazy" decoding="async">
+                <span class="expand-icon" aria-hidden="true">＋</span>
+              </a>
+              <figcaption class="showcase-caption"><strong>Convite e envelope</strong><span>Assinatura no centro e folhagens junto às bordas.</span></figcaption>
+            </figure>
+            <div class="showcase-guide-panel">
+              <figure class="photo-sheet" data-reveal="image">
+                <a class="photo-link photo-link--landscape showcase-photo showcase-photo--guide" href="assets/guia-convite.webp" data-photo aria-label="Ampliar o convite do guia de cores">
+                  <img src="assets/guia-convite.webp" alt="Convite branco suave com filete sálvia e envelope azul claro, como no guia de cores" width="872" height="516" loading="lazy" decoding="async">
+                  <span class="expand-icon" aria-hidden="true">＋</span>
+                </a>
+                <figcaption class="showcase-caption"><strong>Combinação do guia de cores</strong><span>Branco suave, azul claro e um filete sálvia.</span></figcaption>
+              </figure>
+              <div class="showcase-guide-note" data-reveal="type">
+                <span class="showcase-label">Combinação para impressão</span>
+                <p>O envelope colorido revela um convite de aspecto mais claro.</p>
+              </div>
+            </div>
+            <figure class="showcase-stationery" data-reveal="image">
+              <div class="showcase-stationery-pieces">
+                <article class="showcase-piece showcase-piece--date">
+                  <img src="assets/marca/monograma-02.svg" alt="" width="512" height="558" loading="lazy" decoding="async">
+                  <h4>Reserve<br>a data</h4>
+                  <time datetime="2027-03-20">20.03.2027</time>
+                </article>
+                <article class="showcase-piece showcase-piece--menu">
+                  <img src="assets/marca/monograma-principal.svg" alt="" width="512" height="558" loading="lazy" decoding="async">
+                  <h4>Cardápio</h4>
+                  <ul><li>Entrada</li><li>Prato principal</li><li>Sobremesa</li></ul>
+                </article>
+                <article class="showcase-piece showcase-piece--thanks">
+                  <h4>Que bom ter<br>vocês aqui.</h4>
+                  <p>Cartão de agradecimento</p>
+                </article>
+                <article class="showcase-piece showcase-piece--place">
+                  <p>Lugar à mesa</p>
+                  <h4>Nome do convidado</h4>
+                </article>
+                <article class="showcase-piece showcase-piece--program">
+                  <p>Celebração dos noivos</p>
+                  <h4>Programa<br>da cerimônia</h4>
+                </article>
+                <article class="showcase-piece showcase-piece--rsvp">
+                  <h4>Confirmação<br>de presença</h4>
+                  <p>Confirme até [dia e mês]</p>
+                </article>
+              </div>
+              <figcaption class="showcase-caption"><strong>Conjunto de impressos</strong><span>Varie a escala conforme a distância de leitura. Repita o monograma, os tipos e as cores entre as peças.</span></figcaption>
+            </figure>
+          </div>
+        </section>
 
-  </header>
-  <div class="spread-content">
-        <figure class="photo-sheet" data-reveal>
-  <a class="photo-link photo-link--landscape reception-frame" href="assets/recepcao.webp" data-photo aria-label="Ampliar recepção com placa de boas-vindas">
-    <img src="assets/recepcao.webp" alt="Placa de papel em uma composição de linho, pedra e folhagens" width="1536" height="1024" loading="lazy" decoding="async">
-    <span class="mock-ink mock-ink--welcome" aria-hidden="true"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><span>Boas-vindas</span><small>20 de março de 2027</small></span>
-    <span class="expand-icon" aria-hidden="true">＋</span>
-  </a>
-  <figcaption>Recepção com placa de boas-vindas</figcaption>
-</figure>
-        <div class="commentary-pair"><div><h4>Na chegada</h4><p>Use o azul cinza no monograma e texto escuro para os nomes e indicações no mapa de mesas.</p></div><div><h4>À mesa</h4><p>Separe o número do monograma para permitir leitura a distância. Repita a assinatura nas etiquetas das lembranças.</p></div></div></div>
-</section>
-      <section class="spread" id="digital" data-location="digital" data-chapter="aplicacoes" aria-labelledby="digital-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#aplicacoes">Aplicações</a><span>03.3</span></div>
-    <h3 id="digital-titulo">Identidade Digital</h3>
-    <p>Nas telas, a assinatura identifica o casamento. A data e as informações principais ganham prioridade em formatos que circulam pelo celular.</p>
-
-  </header>
-  <div class="spread-content"><div class="digital-lab" data-reveal>
-          <div class="digital-choices js-only"><fieldset><legend>Formato</legend>
-            <label><input type="radio" name="digital-format" value="convite" checked><span>Convite digital</span></label>
-<label><input type="radio" name="digital-format" value="reserve"><span>Reserve a data</span></label>
-<label><input type="radio" name="digital-format" value="mensagem"><span>Mensagem de WhatsApp</span></label>
-<label><input type="radio" name="digital-format" value="publicacao"><span>Publicação social</span></label>
-<label><input type="radio" name="digital-format" value="site"><span>Site do casamento</span></label>
-          </fieldset><p id="digital-note">Monograma e uma mensagem breve, em uma peça vertical.</p></div>
-          <div class="device-stage">
-            <div class="device" id="device" data-format="convite">
-              <div class="device-screen"><div class="device-app" id="device-app" hidden></div><div class="digital-card">
-                <img id="digital-mark" src="assets/marca/monograma-principal.svg" alt="" loading="lazy">
-                <p class="digital-kicker" id="digital-kicker">Convite de casamento</p>
-                <h4 id="digital-title">Celebre com a gente</h4>
-                <time datetime="2027-03-20">20 de março de 2027</time>
-                <p id="digital-detail">Jeremias &amp; Yasmin</p>
-              </div></div>
+        <section class="spread showcase-spread" id="digital" data-location="digital" data-chapter="aplicacoes" aria-labelledby="digital-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#aplicacoes">Aplicações da identidade</a><span>04.2</span></div>
+            <h3 id="digital-titulo">Identidade Digital</h3>
+            <p>A data e as informações essenciais vêm primeiro nos formatos para celular. A assinatura identifica o casamento em cada tela.</p>
+          </header>
+          <div class="spread-content showcase-content">
+            <div class="digital-lab showcase-digital" data-reveal="image">
+              <div class="device-stage showcase-device-stage" aria-live="polite">
+                <div class="device showcase-device" id="device" data-format="convite">
+                  <div class="device-screen">
+                    <div class="device-app" id="device-app" hidden></div>
+                    <div class="digital-card">
+                      <img id="digital-mark" src="assets/marca/monograma-principal.svg" alt="" width="512" height="558" loading="lazy" decoding="async">
+                      <p class="digital-kicker" id="digital-kicker">Convite de casamento</p>
+                      <h4 id="digital-title">Celebre com a gente</h4>
+                      <time datetime="2027-03-20">20 de março de 2027</time>
+                      <p id="digital-detail">Jeremias &amp; Yasmin</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="digital-choices js-only showcase-digital-choices">
+                <fieldset>
+                  <legend>Formatos</legend>
+                  <label><input type="radio" name="digital-format" value="convite" checked><span>Convite digital</span></label>
+                  <label><input type="radio" name="digital-format" value="reserve"><span>Reserve a data</span></label>
+                  <label><input type="radio" name="digital-format" value="mensagem"><span>Mensagem de WhatsApp</span></label>
+                  <label><input type="radio" name="digital-format" value="publicacao"><span>Publicação social</span></label>
+                  <label><input type="radio" name="digital-format" value="site"><span>Site do casamento</span></label>
+                </fieldset>
+                <p id="digital-note">Monograma e uma mensagem breve, em uma peça vertical.</p>
+              </div>
             </div>
           </div>
-        </div><p class="figure-note">Demonstrações de formato e hierarquia visual.</p></div>
-</section>
-      <section class="spread" id="ambientacao" data-location="ambientacao" data-chapter="aplicacoes" aria-labelledby="ambientacao-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#aplicacoes">Aplicações</a><span>03.4</span></div>
-    <h3 id="ambientacao-titulo">Ambientação &amp; Detalhes</h3>
-    <p>Linho, papéis foscos e folhagens retomam no ambiente o que já aparece no convite. O monograma cabe também em detalhes pequenos.</p>
+        </section>
 
-  </header>
-  <div class="spread-content">
-        <figure class="photo-sheet" data-reveal>
-  <a class="photo-link photo-link--landscape table-frame" href="assets/mesa.webp" data-photo aria-label="Ampliar marcador de mesa e lembrança">
-    <img src="assets/mesa.webp" alt="Marcador de mesa em papel, com linho, louça e uma lembrança embalada" width="1536" height="1024" loading="lazy" decoding="async">
-    <span class="mock-ink mock-ink--table" aria-hidden="true"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><small>Mesa</small><span>06</span></span>
-    <span class="expand-icon" aria-hidden="true">＋</span>
-  </a>
-  <figcaption>Marcador de mesa e lembrança</figcaption>
-</figure>
-        <div class="detail-pair"><figure class="photo-sheet" data-reveal>
-  <a class="photo-link" href="assets/guardanapo.webp" data-photo aria-label="Ampliar guardanapo fornecido como referência">
-    <img src="assets/guardanapo.webp" alt="Monograma YJ azul sobre guardanapo branco texturizado" width="1254" height="1254" loading="lazy" decoding="async">
-    <span class="expand-icon" aria-hidden="true">＋</span>
-  </a>
-  <figcaption>Guardanapo fornecido como referência</figcaption>
-</figure>
-        <div class="detail-note" data-reveal><img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async"><h4>Uma assinatura discreta</h4><p>Em um guardanapo, selo ou etiqueta, o monograma basta para ligar a peça ao restante da celebração.</p></div></div></div>
-</section>
-    </div>
-    </section>
-
-    <section class="chapter" aria-labelledby="experiencia-titulo">
-    <header class="chapter-cover chapter-cover--experiencia" id="experiencia" data-location="experiencia" data-chapter="experiencia">
-  <div class="chapter-cover__inner">
-    <div class="chapter-kicker"><span>Capítulo 04</span><span class="chapter-rule" aria-hidden="true"></span></div>
-    <div class="chapter-art" aria-hidden="true"><img src="assets/marca/monograma-branco.svg" alt="" loading="lazy" decoding="async"></div>
-    <div class="chapter-cover__bottom">
-      <h2 id="experiencia-titulo" data-reveal="type"><span>Experiência</span> <span>da Marca</span></h2>
-      <p data-reveal style="--delay:110ms">O que une o primeiro convite à lembrança que fica depois da festa.</p>
-    </div>
-  </div>
-</header>
-    <div class="chapter-pages">
-      <section class="spread" id="assinatura" data-location="assinatura" data-chapter="experiencia" aria-labelledby="assinatura-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#experiencia">Experiência da Marca</a><span>04.1</span></div>
-    <h3 id="assinatura-titulo">Assinatura Visual</h3>
-    <p>A assinatura completa funciona como ponto de encontro entre cor, tipografia e material.</p>
-
-  </header>
-  <div class="spread-content"><div class="signature-board" data-reveal>
-        <div class="signature-board__ink"><img src="assets/marca/logo-02.svg" alt="Assinatura oficial em branco mineral" loading="lazy" decoding="async"><p>Uma celebração da nossa união.</p></div>
-        <div class="signature-board__materials"><img src="assets/papel.webp" alt="Detalhe da textura do papel" width="259" height="259" loading="lazy"><div aria-label="As quatro cores oficiais"><span style="--tone:var(--blue)" title="Azul cinza #7F92A0"></span><span style="--tone:var(--mist)" title="Azul névoa #C2D5E4"></span><span style="--tone:var(--sage)" title="Verde sálvia #9EAF8B"></span><span style="--tone:var(--paper)" title="Branco mineral #ECEDE8"></span></div></div>
-      </div></div>
-</section>
-      <section class="spread" id="composicao" data-location="composicao" data-chapter="experiencia" aria-labelledby="composicao-titulo">
-  <header class="spread-heading">
-    <div class="spread-meta"><a href="#experiencia">Experiência da Marca</a><span>04.2</span></div>
-    <h3 id="composicao-titulo">Composição &amp; Estilo</h3>
-    <p>Reserve um eixo claro para a informação. A assinatura, a textura e os elementos gráficos podem assumir papéis diferentes conforme a peça.</p>
-
-  </header>
-  <div class="spread-content"><div class="composition-grid">
-        <figure data-reveal><div class="composed composed--letter"><img src="assets/marca/logo-principal.svg" alt="" loading="lazy" decoding="async"><span>Com carinho</span></div><figcaption><strong>Composição central</strong><p>Alinhamento vertical e margens amplas para convites e mensagens.</p></figcaption></figure>
-        <figure data-reveal style="--delay:75ms"><div class="composed composed--margin"><img src="assets/marca/monograma-principal.svg" alt="" loading="lazy" decoding="async"><span>À mesa</span><small>20.03.2027</small></div><figcaption><strong>Composição assimétrica</strong><p>Monograma no canto e informação em destaque para menus e sinalização.</p></figcaption></figure>
-      </div></div>
-</section>
-    </div>
-    <section class="closing" id="grande-dia" data-location="grande-dia" data-chapter="experiencia" aria-labelledby="grande-dia-titulo">
-      <div class="closing__inner">
-        <span class="closing-meta">04.3</span>
-        <h3 id="grande-dia-titulo">O Grande Dia</h3>
-        <div class="closing-mark" data-reveal="image"><img src="assets/marca/logo-02.svg" alt="Assinatura de Jeremias e Yasmin, 20 de março de 2027" loading="lazy" decoding="async"></div>
-        <p data-reveal="type">A expressão de uma história que escolheu ser para sempre.</p>
+        <section class="spread showcase-spread" id="convidados" data-location="convidados" data-chapter="aplicacoes" aria-labelledby="convidados-titulo">
+          <header class="spread-heading">
+            <div class="spread-meta"><a href="#aplicacoes">Aplicações da identidade</a><span>04.3</span></div>
+            <h3 id="convidados-titulo">Experiência dos Convidados</h3>
+            <p>Da entrada ao lugar à mesa, texto e numeração precisam ser fáceis de localizar. Linho, papéis foscos e folhagens retomam os materiais e as cores do convite.</p>
+          </header>
+          <div class="spread-content showcase-content">
+            <figure class="photo-sheet" data-reveal="image">
+              <a class="photo-link photo-link--landscape showcase-photo showcase-photo--reception" href="assets/recepcao.webp" data-photo aria-label="Ampliar placa de boas-vindas">
+                <img src="assets/recepcao.webp" alt="Placa de boas-vindas entre linho, pedra e folhagens" width="1536" height="1024" loading="lazy" decoding="async">
+                <span class="mock-ink mock-ink--welcome" aria-hidden="true"><img src="assets/marca/monograma-principal.svg" alt="" width="512" height="558" loading="lazy" decoding="async"><span>Boas-vindas</span><small>20 de março de 2027</small></span>
+                <span class="expand-icon" aria-hidden="true">＋</span>
+              </a>
+              <figcaption class="showcase-caption"><strong>Na chegada</strong><span>Use azul acinzentado no monograma e texto escuro para orientar a leitura do mapa de mesas.</span></figcaption>
+            </figure>
+            <div class="showcase-table-scenes" id="ambientacao">
+              <figure class="photo-sheet" data-reveal="image">
+                <a class="photo-link photo-link--landscape showcase-photo showcase-photo--table" href="assets/mesa.webp" data-photo aria-label="Ampliar marcador de mesa e lembrança">
+                  <img src="assets/mesa.webp" alt="Marcador de mesa em papel, louça, linho e uma lembrança embalada" width="1536" height="1024" loading="lazy" decoding="async">
+                  <span class="mock-ink mock-ink--table" aria-hidden="true"><img src="assets/marca/monograma-principal.svg" alt="" width="512" height="558" loading="lazy" decoding="async"><small>Mesa</small><span>06</span></span>
+                  <span class="expand-icon" aria-hidden="true">＋</span>
+                </a>
+                <figcaption class="showcase-caption"><strong>À mesa</strong><span>Separe o número do monograma para facilitar a leitura a distância. Repita a marca na etiqueta da lembrança.</span></figcaption>
+              </figure>
+              <figure class="photo-sheet" data-reveal="image">
+                <a class="photo-link showcase-photo showcase-photo--napkin" href="assets/guardanapo.webp" data-photo aria-label="Ampliar guardanapo assinado">
+                  <img src="assets/guardanapo.webp" alt="Monograma YJ em azul sobre guardanapo branco texturizado" width="1254" height="1254" loading="lazy" decoding="async">
+                  <span class="expand-icon" aria-hidden="true">＋</span>
+                </a>
+                <figcaption class="showcase-caption"><strong>Assinatura discreta</strong><span>Em guardanapos, selos e etiquetas, o monograma funciona sozinho.</span></figcaption>
+              </figure>
+            </div>
+            <div class="showcase-guide-panel showcase-guide-panel--fingerprint">
+              <figure class="photo-sheet" data-reveal="image">
+                <a class="photo-link photo-link--landscape showcase-photo showcase-photo--guide" href="assets/guia-quadro-digitais.webp" data-photo aria-label="Ampliar quadro de digitais">
+                  <img src="assets/guia-quadro-digitais.webp" alt="Quadro com os nomes dos noivos, árvore de digitais azuis e verdes, concha e arco nos cantos" width="873" height="516" loading="lazy" decoding="async">
+                  <span class="expand-icon" aria-hidden="true">＋</span>
+                </a>
+                <figcaption class="showcase-caption"><strong>Quadro de digitais</strong><span>Aplicação do guia de cores.</span></figcaption>
+              </figure>
+              <div class="showcase-guide-note" data-reveal="type">
+                <span class="showcase-label">Lembrança da celebração</span>
+                <p>Nas digitais, o azul e o verde ficam no centro. A concha e o arco fecham a composição nos cantos.</p>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+      <section class="closing" id="grande-dia" data-location="grande-dia" data-chapter="aplicacoes" aria-labelledby="grande-dia-titulo">
+        <div class="closing__inner">
+          <div class="closing-copy">
+            <span class="closing-meta">04.4</span>
+            <h3 id="grande-dia-titulo" data-reveal="type">O Grande Dia</h3>
+            <p data-reveal="caption">A expressão de uma história que escolheu ser para sempre.</p>
+          </div>
+          <div class="closing-mark" data-reveal="image">
+            <img src="assets/marca/logo-02.svg" alt="Assinatura de Jeremias e Yasmin, 20 de março de 2027" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </section>
     </section>
   </main>
 
   <footer class="footer">
-    <div><img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async"><div><strong>Jeremias &amp; Yasmin</strong><span>Guia da identidade visual · Edição 2026</span></div></div>
+    <div class="footer-name"><img src="assets/marca/monograma-02.svg" alt="" loading="lazy" decoding="async"><div><strong>Jeremias &amp; Yasmin</strong><span>Guia de identidade visual · Edição 2026</span></div></div>
     <nav aria-label="Navegação do rodapé"><a href="#indice">Índice</a><a class="button button--light" href="#inicio">Voltar ao topo</a></nav>
   </footer>
 
@@ -420,10 +756,16 @@
     <form id="story-form">
       <h2 id="story-dialog-title">Editar nossa história</h2>
       <p>O rascunho fica salvo neste navegador.</p>
-      <label for="historia-inicio">Como tudo começou</label><textarea id="historia-inicio" name="inicio" rows="3" maxlength="600"></textarea>
-<label for="historia-caminho">O caminho até aqui</label><textarea id="historia-caminho" name="caminho" rows="3" maxlength="600"></textarea>
-<label for="historia-significado">O sentido deste dia</label><textarea id="historia-significado" name="significado" rows="3" maxlength="600"></textarea>
-      <div class="dialog-actions"><button class="button" type="button" data-close>Cancelar</button><button class="button button--solid" type="submit">Salvar rascunho</button></div>
+      <label for="historia-inicio">Como tudo começou</label>
+      <textarea id="historia-inicio" name="inicio" rows="3" maxlength="600"></textarea>
+      <label for="historia-caminho">O caminho até aqui</label>
+      <textarea id="historia-caminho" name="caminho" rows="3" maxlength="600"></textarea>
+      <label for="historia-significado">O sentido deste dia</label>
+      <textarea id="historia-significado" name="significado" rows="3" maxlength="600"></textarea>
+      <div class="dialog-actions">
+        <button class="button" type="button" data-close>Cancelar</button>
+        <button class="button button--solid" type="submit">Salvar rascunho</button>
+      </div>
     </form>
   </dialog>
   <dialog class="dialog photo-dialog" id="photo-dialog" aria-label="Detalhe da aplicação">

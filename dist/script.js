@@ -6,9 +6,11 @@ const menu = document.querySelector(".menu");
 const menuSummary = menu.querySelector("summary");
 const menuCurrent = menu.querySelector(".menu-current");
 const progress = document.querySelector(".progress span");
+const cover = document.querySelector(".cover");
+const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
 const locations = [...document.querySelectorAll("[data-location]")];
 const chapterLinks = [...document.querySelectorAll("[data-chapter-link]")];
-const indexLinks = [...document.querySelectorAll("#indice a[href^='#']")];
+const sectionLinks = [...document.querySelectorAll("[data-section-link]")];
 let currentLocation;
 let scrollFrame = null;
 
@@ -16,22 +18,27 @@ function updatePosition() {
   scrollFrame = null;
   const scrollLimit = document.documentElement.scrollHeight - window.innerHeight;
   const ratio = scrollLimit > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollLimit)) : 0;
-  progress.style.transform = `scaleX(${ratio})`;
-
-  const threshold = window.innerHeight * 0.4;
+  const threshold = window.innerHeight * 0.33;
   const nearest = locations.findLast((location) => location.getBoundingClientRect().top <= threshold) ?? locations[0];
+  progress.style.transform = `scaleX(${ratio})`;
+  if (!motionPreference.matches && window.scrollY < window.innerHeight) {
+    cover.style.setProperty("--cover-shift", Math.min(42, Math.max(0, window.scrollY) * 0.08));
+  }
+
   if (currentLocation === nearest) return;
   currentLocation = nearest;
   const chapterId = nearest.dataset.chapter;
   const chapterLink = chapterLinks.find((link) => link.dataset.chapterLink === chapterId);
-  menuCurrent.textContent = chapterLink?.lastChild.textContent.trim() ?? (nearest.id === "indice" ? "Índice do guia" : "Introdução");
+  const sectionLink = sectionLinks.find((link) => link.dataset.sectionLink === nearest.id);
+  menuCurrent.textContent = sectionLink?.textContent.trim() ?? chapterLink?.dataset.title
+    ?? (nearest.id === "indice" ? "Índice do guia" : "Introdução");
 
   for (const link of chapterLinks) {
-    if (link === chapterLink) link.setAttribute("aria-current", "true");
+    if (link.dataset.chapterLink === chapterId) link.setAttribute("aria-current", "true");
     else link.removeAttribute("aria-current");
   }
-  for (const link of indexLinks) {
-    if (link.hash === `#${nearest.id}`) link.setAttribute("aria-current", "location");
+  for (const link of sectionLinks) {
+    if (link.dataset.sectionLink === nearest.id) link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
   }
 }
@@ -48,12 +55,13 @@ updatePosition();
 
 menu.addEventListener("click", (event) => {
   const link = event.target.closest("nav a");
-  if (!link) return;
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   const target = document.getElementById(link.hash.slice(1));
+  const heading = target?.querySelector("h1, h2, h3");
   menu.open = false;
-  if (target) {
-    target.tabIndex = -1;
-    target.focus({ preventScroll: true });
+  if (heading) {
+    heading.tabIndex = -1;
+    requestAnimationFrame(() => heading.focus({ preventScroll: true }));
   }
 });
 document.addEventListener("click", (event) => {
@@ -66,7 +74,6 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
 if (!motionPreference.matches && "IntersectionObserver" in window) {
   const reveal = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) {
@@ -87,11 +94,11 @@ if (!motionPreference.matches && "IntersectionObserver" in window) {
 const markPath = "assets/marca/";
 const variants = [
   { label: "principal", logo: "logo-principal", mark: "monograma-principal", surface: "paper" },
-  { label: "02, em branco mineral", logo: "logo-02", mark: "monograma-02", surface: "blue" },
-  { label: "03, em verde sálvia", logo: "logo-03", mark: "monograma-03", surface: "ink" },
-  { label: "04, em branco mineral", logo: "logo-04", mark: "monograma-04", surface: "ink" },
-  { label: "branca", logo: "logo-branca", mark: "monograma-branco", surface: "blue" },
-  { label: "preta", logo: "logo-preta", mark: "monograma-preto", surface: "mist" }
+  { label: "02, em branco suave", logo: "logo-02", mark: "monograma-02", surface: "blue" },
+  { label: "03, em verde sálvia", logo: "logo-03", mark: "monograma-03", surface: "paper" },
+  { label: "04, em branco suave", logo: "logo-04", mark: "monograma-04", surface: "sage" },
+  { label: "branca", logo: "logo-branca", mark: "monograma-branco", surface: "black" },
+  { label: "preta", logo: "logo-preta", mark: "monograma-preto", surface: "white" }
 ];
 const variantPreview = document.querySelector("#variation-preview");
 const [variantLogo, variantMark] = variantPreview.querySelectorAll("img");

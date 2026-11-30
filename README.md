@@ -6,12 +6,13 @@ Para usar um servidor local, execute `python -m http.server 4173 --bind 127.0.0.
 
 Em **Nossa História**, o botão **Editar rascunho** permite preencher os três textos e guardá-los no navegador. Para incorporar a versão definitiva ao guia, edite o texto dos elementos com o atributo `data-story-text` em `dist/index.html`.
 
-Os nomes e a data vêm dos materiais fornecidos. Instrument Serif e Instrument Sans são escolhas complementares para o guia. Os nomes descritivos das cores e os tamanhos mínimos são sugestões de aplicação. Os valores da paleta e os arquivos vetoriais vêm dos SVGs originais.
+Os nomes, a data, as quatro cores e suas proporções de uso vêm dos materiais fornecidos. Instrument Serif e Instrument Sans compõem a tipografia editorial do guia. Os tamanhos mínimos e a área de proteção são sugestões de aplicação.
 
 ## Imagens
 
 - `dist/assets/convite.webp` e `dist/assets/guardanapo.webp` são versões otimizadas das referências fornecidas. Os recortes de folhagens e de textura são derivados dessas imagens.
 - `dist/assets/recepcao.webp` e `dist/assets/mesa.webp` são cenas geradas com o ImageGen integrado ao Codex. A página aplica o monograma vetorial oficial e a tipografia como camadas sobre as superfícies em branco.
+- A prancha de assinatura e o recorte de folhagem vêm da página 1 do PDF da identidade. As imagens do convite e do quadro de digitais usadas como exemplos vêm do guia de cores. A concha e o arco reaproveitam os traços vetoriais da assinatura principal.
 
 ### Prompts das cenas
 
