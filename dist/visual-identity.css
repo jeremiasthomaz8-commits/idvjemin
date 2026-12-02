@@ -60,7 +60,7 @@
 
 .visual-identity .identity-subhead h4,
 .visual-identity .identity-hierarchy h4 {
-  font: 400 clamp(1.9rem, 3.9vw, 4rem)/.94 var(--serif);
+  font: 400 clamp(1.9rem, 3.9vw, 4rem)/.94 var(--display);
 }
 
 .visual-identity .identity-subhead p,
@@ -272,12 +272,12 @@
 .visual-identity .identity-color-sage { --sample: var(--sage); grid-column: span 2; }
 .visual-identity .identity-color-blue { --sample: var(--blue); grid-column: span 2; }
 
-.visual-identity .identity-color-field h4 { font: 400 clamp(1.55rem, 3.25vw, 3.2rem)/.93 var(--serif); }
+.visual-identity .identity-color-field h4 { font: 400 clamp(1.25rem, 2.7vw, 2.8rem)/1.05 var(--display); }
 .visual-identity .identity-color-field > p { margin-top: .35rem; font-size: .8rem; }
 .visual-identity .identity-color-share {
   margin: auto 0 0;
   padding-block: .45rem .35rem;
-  font: 400 clamp(2.45rem, 4.4vw, 4.3rem)/1 var(--serif);
+  font: 400 clamp(2.45rem, 4.4vw, 4.3rem)/1 var(--display);
   letter-spacing: -.045em;
 }
 .visual-identity .identity-color-paper .identity-color-share { font-size: clamp(4rem, 8.4vw, 8.2rem); }
@@ -339,7 +339,7 @@
 .visual-identity .identity-combination-plates figcaption { padding-top: .45rem; font-size: .76rem; }
 
 .visual-identity .identity-specimen { padding: var(--identity-inset); min-width: 0; }
-.visual-identity .identity-specimen-serif { background: var(--deep-blue); color: var(--paper); }
+.visual-identity .identity-specimen-display { background: var(--deep-blue); color: var(--paper); }
 .visual-identity .identity-specimen-sans { background: var(--mist); color: var(--ink); }
 
 .visual-identity .identity-specimen > header {
@@ -354,9 +354,9 @@
 
 .visual-identity .identity-specimen > header h4 { font: 650 .94rem/1.4 var(--sans); }
 .visual-identity .identity-specimen > header span { font-size: .8rem; }
-.visual-identity .identity-serif-title {
+.visual-identity .identity-display-title {
   padding-block: .2em .26em;
-  font: 400 clamp(4rem, 10vw, 10rem)/.79 var(--serif);
+  font: 300 clamp(3.1rem, 8.2vw, 8.75rem)/.95 var(--display);
   letter-spacing: -.035em;
 }
 .visual-identity .identity-sans-title {
@@ -366,7 +366,7 @@
 }
 .visual-identity .identity-specimen-body { max-width: 35rem; padding-bottom: 1.4rem; font-size: clamp(.95rem, 2vw, 1.28rem); }
 .visual-identity .identity-glyphs { font: 450 clamp(.8rem, 2.7vw, 2.2rem)/1.43 var(--sans); letter-spacing: .02em; overflow-wrap: anywhere; }
-.visual-identity .identity-specimen-serif .identity-glyphs { font-family: var(--serif); font-size: clamp(1.07rem, 3.2vw, 2.7rem); font-weight: 400; }
+.visual-identity .identity-specimen-display .identity-glyphs { font-family: var(--display); font-size: clamp(1.07rem, 3.2vw, 2.7rem); font-weight: 400; }
 
 .visual-identity .identity-weights {
   display: grid;
@@ -382,7 +382,8 @@
   font-size: .78rem;
 }
 .visual-identity .identity-weights b { font: 400 clamp(1.8rem, 4.2vw, 4.25rem)/.95 var(--sans); }
-.visual-identity .identity-specimen-serif .identity-weights b { font-family: var(--serif); }
+.visual-identity .identity-specimen-display .identity-weights b { font-family: var(--display); }
+.visual-identity .identity-specimen-display .identity-weights li:first-child b { font-weight: 300; }
 .visual-identity .identity-specimen-sans .identity-weights li:nth-child(2) b { font-weight: 500; }
 .visual-identity .identity-specimen-sans .identity-weights li:nth-child(3) b { font-weight: 600; }
 .visual-identity .identity-specimen-sans .identity-weights li:nth-child(4) b { font-weight: 700; }
@@ -399,8 +400,8 @@
 .visual-identity .identity-hierarchy dt,
 .visual-identity .identity-hierarchy dd:last-child { font-size: .78rem; color: var(--subtle, var(--ink)); }
 .visual-identity .identity-hierarchy dt { font-weight: 650; }
-.visual-identity .identity-hierarchy-title { font: 400 clamp(2rem, 5.4vw, 5.4rem)/1 var(--serif); }
-.visual-identity .identity-hierarchy-section { font: 400 clamp(1.65rem, 3.8vw, 3.7rem)/1 var(--serif); }
+.visual-identity .identity-hierarchy-title { font: 300 clamp(2rem, 5.4vw, 5.4rem)/1 var(--display); }
+.visual-identity .identity-hierarchy-section { font: 400 clamp(1.65rem, 3.8vw, 3.7rem)/1 var(--display); }
 .visual-identity .identity-hierarchy-body { font-size: .92rem; }
 .visual-identity .identity-hierarchy-caption { font-size: .75rem; font-weight: 600; }
 

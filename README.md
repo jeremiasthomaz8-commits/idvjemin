@@ -6,7 +6,7 @@ Para usar um servidor local, execute `python -m http.server 4173 --bind 127.0.0.
 
 Em **Nossa História**, o botão **Editar rascunho** permite preencher os três textos e guardá-los no navegador. Para incorporar a versão definitiva ao guia, edite o texto dos elementos com o atributo `data-story-text` em `dist/index.html`.
 
-Os nomes, a data, as quatro cores e suas proporções de uso vêm dos materiais fornecidos. Instrument Serif e Instrument Sans compõem a tipografia editorial do guia. Os tamanhos mínimos e a área de proteção são sugestões de aplicação.
+Os nomes, a data, as quatro cores e suas proporções de uso vêm dos materiais fornecidos. Fahkwang compõe os títulos e Instrument Sans, os textos de leitura. Os arquivos das fontes e suas licenças SIL OFL estão em `dist/assets/fontes`. Os tamanhos mínimos e a área de proteção são sugestões de aplicação.
 
 ## Imagens
 
